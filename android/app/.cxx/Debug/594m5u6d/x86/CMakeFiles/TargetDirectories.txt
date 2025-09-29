@@ -1,0 +1,2 @@
+/home/hamza/StudioProjects/samae_project/android/app/.cxx/Debug/594m5u6d/x86/CMakeFiles/edit_cache.dir
+/home/hamza/StudioProjects/samae_project/android/app/.cxx/Debug/594m5u6d/x86/CMakeFiles/rebuild_cache.dir
